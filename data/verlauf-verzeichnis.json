@@ -1,5 +1,5 @@
 {
- "abgerufen": "2026-11-29T15:10:12+01:00",
+ "abgerufen": "2026-11-30T17:49:58+01:00",
  "hinweis": "Verzeichnis der Monatsdateien mit Stundenwerten. Die Seite laedt den Monat des gewaehlten Tages.",
  "monate": [
   {
@@ -715,7 +715,7 @@
   {
    "monat": "2026-11",
    "datei": "data/verlauf/2026-11.json",
-   "stunden": 686
+   "stunden": 713
   }
  ]
 }
