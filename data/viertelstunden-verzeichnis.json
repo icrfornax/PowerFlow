@@ -30477,12 +30477,26 @@
   },
   {
    "tag": "2026-12-02",
-   "marken": 69,
+   "marken": 96,
    "erzeugungsreihen": 11,
    "preis_viertelstuendlich": true,
+   "auffaellig": 0
+  },
+  {
+   "tag": "2026-12-03",
+   "marken": 96,
+   "erzeugungsreihen": 11,
+   "preis_viertelstuendlich": true,
+   "auffaellig": 0
+  },
+  {
+   "tag": "2026-12-04",
+   "marken": 25,
+   "erzeugungsreihen": 11,
+   "preis_viertelstuendlich": null,
    "auffaellig": 0
   }
  ],
  "von": "2015-01-01",
- "bis": "2026-12-02"
+ "bis": "2026-12-04"
 }
