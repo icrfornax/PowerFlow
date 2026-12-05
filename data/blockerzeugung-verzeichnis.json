@@ -70,8 +70,8 @@
    "jahr": 2026,
    "datei": "data/blockerzeugung/2026.json",
    "bloecke": 131,
-   "abdeckung_prozent": 89.7,
-   "bytes": 280407
+   "abdeckung_prozent": 89.9,
+   "bytes": 280524
   }
  ]
 }
