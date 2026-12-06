@@ -321,7 +321,7 @@
    "quelle": "entsoe",
    "beleg": "docs/beleg-engpasskosten.md",
    "dateien": 1,
-   "bytes": 10960,
+   "bytes": 11232,
    "zeitraum": null,
    "muster": "data/engpasskosten.json",
    "abzug": "data/engpasskosten.json",
@@ -389,5 +389,5 @@
   }
  ],
  "dateien_gesamt": 4558,
- "bytes_gesamt": 95515427
+ "bytes_gesamt": 95515699
 }
