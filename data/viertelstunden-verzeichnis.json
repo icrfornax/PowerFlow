@@ -30554,12 +30554,33 @@
   },
   {
    "tag": "2026-12-13",
-   "marken": 80,
+   "marken": 96,
    "erzeugungsreihen": 11,
    "preis_viertelstuendlich": true,
+   "auffaellig": 0
+  },
+  {
+   "tag": "2026-12-14",
+   "marken": 96,
+   "erzeugungsreihen": 11,
+   "preis_viertelstuendlich": true,
+   "auffaellig": 0
+  },
+  {
+   "tag": "2026-12-15",
+   "marken": 96,
+   "erzeugungsreihen": 11,
+   "preis_viertelstuendlich": true,
+   "auffaellig": 0
+  },
+  {
+   "tag": "2026-12-16",
+   "marken": 5,
+   "erzeugungsreihen": 11,
+   "preis_viertelstuendlich": null,
    "auffaellig": 0
   }
  ],
  "von": "2015-01-01",
- "bis": "2026-12-13"
+ "bis": "2026-12-16"
 }
