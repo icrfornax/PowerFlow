@@ -30575,9 +30575,9 @@
   },
   {
    "tag": "2026-12-16",
-   "marken": 5,
+   "marken": 62,
    "erzeugungsreihen": 11,
-   "preis_viertelstuendlich": null,
+   "preis_viertelstuendlich": true,
    "auffaellig": 0
   }
  ],
